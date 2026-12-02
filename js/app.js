@@ -70,6 +70,10 @@ agreeCheckbox.addEventListener("change", function () {
   }
 });
 
+teamInput.addEventListener("input", validateTeam);
+playersInput.addEventListener("input", validatePlayers);
+phoneInput.addEventListener("input", validatePhone);
+
 form.addEventListener("submit", function (event) {
   event.preventDefault();
 
