@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escape room Cheia Pierdută</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="page-wrapper">
+    <section class="card" id="form-card">
+      <div class="card-header">
+        <span class="key-icon" aria-hidden="true">🔑</span>
+        <h1>Escape room Cheia Pierdută</h1>
+      </div>
+      <p class="subtitle">Rezervă o cameră pentru echipă</p>
+
+      <form id="booking-form" novalidate>
+        <div class="form-group">
+          <label for="team-name">Numele echipei</label>
+          <input type="text" id="team-name" name="teamName">
+          <span class="error-message" id="team-error">Numele echipei are cel puțin 3 caractere</span>
+        </div>
+
+        <div class="form-group">
+          <label for="players-count">Numărul de jucători</label>
+          <input type="text" id="players-count" name="playersCount">
+          <span class="error-message" id="players-error">O echipă are între 2 și 6 jucători</span>
+        </div>
+
+        <div class="form-group">
+          <label for="phone-number">Telefon</label>
+          <input type="text" id="phone-number" name="phoneNumber">
+          <span class="error-message" id="phone-error">Telefonul are 9 cifre, de ex. 060123456</span>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="agree-rules">
+          <label for="agree-rules">Sunt de acord cu regulile</label>
+        </div>
+
+        <button type="submit" id="submit-btn" class="submit-btn disabled" disabled>Rezervă camera</button>
+      </form>
+    </section>
+
+    <section class="card success-card" id="success-box">
+      <div class="success-title">
+        <span aria-hidden="true">🔒</span>
+        <h2>Rezervat!</h2>
+      </div>
+      <p id="success-message"> Echipa "Detectivii" e înscrisă. Succes la evadare!</p>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
