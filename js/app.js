@@ -70,7 +70,6 @@ agreeCheckbox.addEventListener("change", function () {
   }
 });
 
-
 form.addEventListener("submit", function (event) {
   event.preventDefault();
 
@@ -82,5 +81,17 @@ form.addEventListener("submit", function (event) {
   const playersOk = validatePlayers();
   const phoneOk = validatePhone();
 
+  if (teamOk && playersOk && phoneOk) {
+    const teamName = teamInput.value.trim();
+    resultMessage.textContent = "";
 
+    const prefix = document.createTextNode("Echipa „");
+    const suffix = document.createTextNode("” e înscrisă. Succes la evadare!");
+    resultMessage.appendChild(prefix);
+    resultMessage.appendChild(document.createTextNode(teamName));
+    resultMessage.appendChild(suffix);
+
+    formCard.style.display = "none";
+    resultCard.style.display = "block";
+  }
 });
